@@ -1,0 +1,35 @@
+﻿# Secrets et configuration locale
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Environnements Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Bases de données locales
+*.db
+*.sqlite
+*.sqlite3
+
+# Les datasets, modèles et outputs sont volontairement inclus.
+# data/ais/
+# data/m5/
+# data/processed/
+# models/
+# outputs/
+
+# Conserver les fichiers de documentation et dossiers vides
+!data/**/.gitkeep
+!data/**/README.md
+!models/.gitkeep
+!models/README.md

@@ -1,0 +1,55 @@
+{
+  "log": [
+    "Agent 1 : 8850 séquences d'attente AIS chargées",
+    "Agent 2 : prévisions de 600 séries chargées",
+    "Agent 3 : taux de service 76.6%, distribution {'Faible': 8, 'Modéré': 134, 'Élevé': 133, 'Critique': 325}",
+    "Agent 4 : 592 actions recommandées sur 592 séries analysées",
+    "Rapport final généré"
+  ],
+  "agent3_metrics": {
+    "n_series": 600,
+    "risk_distribution": {
+      "Faible": 8,
+      "Modéré": 134,
+      "Élevé": 133,
+      "Critique": 325
+    },
+    "n_series_high_or_critical": 458,
+    "mean_p_stockout": 0.721817,
+    "mean_p_stockout_baseline": 0.113283,
+    "portfolio_fill_rate": 0.76605,
+    "portfolio_fill_rate_p10": 0.756956,
+    "expected_lost_units": 5366.27,
+    "expected_lost_units_baseline": 196.53,
+    "expected_revenue_at_risk": 17339.64,
+    "mean_simulated_delay_days": 7.0,
+    "p90_simulated_delay_days": 7.0
+  },
+  "agent4_summary": {
+    "n_series_total": 600,
+    "n_series_analysed": 592,
+    "n_series_with_action": 592,
+    "n_series_no_action": 0,
+    "recommended_families": {
+      "S2": 574,
+      "S4": 18
+    },
+    "n_target_met_before": 0,
+    "n_target_met_after": 170,
+    "expected_lost_units_before": 5363.66,
+    "expected_lost_units_after": 852.69,
+    "expected_lost_units_avoided": 4510.97,
+    "total_cost_before": 9351.319401,
+    "total_cost_after": 4577.98379,
+    "net_gain": 4773.335611,
+    "net_cost_change": -4773.335611,
+    "strategy_spend": 2696.538075,
+    "best_global_option": {
+      "option_id": "S2_alt_8j",
+      "label": "Fournisseur alternatif (8 j de couverture, délai 5 j)",
+      "family": "Fournisseur alternatif",
+      "fill_rate": 0.962732,
+      "cost_total": 4535.018307
+    }
+  }
+}
